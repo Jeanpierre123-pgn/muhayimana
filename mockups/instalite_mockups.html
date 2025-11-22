@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>InstaLite Mockups</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <style>
+        body { background: #fafafa; padding: 2rem; }
+        .mockup-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(320px,1fr));
+            gap: 2rem;
+        }
+        .mock-card {
+            border: 1px solid #eee;
+            border-radius: 16px;
+            padding: 1.5rem;
+            background: white;
+        }
+        .mock-header {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: #cc2366;
+        }
+        .wire-box {
+            height: 220px;
+            border-radius: 24px;
+            border: 2px dashed #e0e0e0;
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+        .wire-element {
+            height: 16px;
+            border-radius: 10px;
+            background: linear-gradient(90deg,#f09433,#cc2366);
+            opacity: 0.2;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="text-align:center;">InstaLite UI Mockups</h1>
+    <p style="text-align:center;">High-level wireframes mirrored in the PHP implementation.</p>
+    <div class="mockup-grid">
+        <div class="mock-card">
+            <div class="mock-header">Sign Up</div>
+            <div class="wire-box">
+                <div class="wire-element" style="width:60%; height:28px;"></div>
+                <div class="wire-element"></div>
+                <div class="wire-element"></div>
+                <div class="wire-element"></div>
+                <div class="wire-element" style="width:80%;"></div>
+            </div>
+            <p>Gradient hero + stacked form card with inline validation lines and Google button.</p>
+        </div>
+        <div class="mock-card">
+            <div class="mock-header">Sign In</div>
+            <div class="wire-box">
+                <div class="wire-element" style="width:45%; height:28px;"></div>
+                <div class="wire-element"></div>
+                <div class="wire-element"></div>
+                <div class="wire-element" style="width:70%;"></div>
+                <div class="wire-element" style="width:90%;"></div>
+            </div>
+            <p>Central card showing logo, field stack, error toast, and mock Google login.</p>
+        </div>
+        <div class="mock-card">
+            <div class="mock-header">Dashboard & CRUD</div>
+            <div class="wire-box">
+                <div class="wire-element" style="width:85%; height:28px;"></div>
+                <div class="wire-element" style="width:80%;"></div>
+                <div class="wire-element" style="width:40%;"></div>
+                <div class="wire-element"></div>
+                <div class="wire-element"></div>
+            </div>
+            <p>Two-column layout: quick action card + CRUD grid of post cards with edit/delete affordances.</p>
+        </div>
+    </div>
+</body>
+</html>
+
